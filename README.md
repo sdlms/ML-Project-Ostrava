@@ -41,8 +41,8 @@ Mixup (α = 0.2) was tested in phase 3 as an ablation, with every other setting 
 | Model | Accuracy | Macro-F1 |
 |---|---|---|
 | Baseline CNN (Milestone 1) | 32.6 % | 0.311 |
-| **ResNet18 without Mixup (final model)** | **75.6 %** | **0.749** |
-| ResNet18 with Mixup | 75.0 % | 0.741 |
+| **ResNet18 without Mixup (final model)** | **75.1 %** | **0.742** |
+| ResNet18 with Mixup | 75.3 % | 0.745 |
 
 Random guessing gives about 2 %. The final model was selected on the validation set (79.6 % accuracy) before evaluating on the test set. Mixup reduced the train/validation gap but did not improve validation or test performance within the 15-epoch budget.
 
